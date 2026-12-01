@@ -31,7 +31,7 @@ Expression: "identifier.where(type.coding.where(system = 'http://terminology.hl7
 
 Instance: pat-ep
 InstanceOf: PatientEMPD
-Title: "電子處方箋-病人基本資料"
+Title: "電子處方箋-病人基本資料範例"
 Description: "電子處方箋-病人基本資料範例"
 Usage: #example
 * identifier[idCardNumber]

@@ -84,8 +84,11 @@ The Binding on the type slicer MedicationRequest.medication[x] applies to all it
 %The html source is not well formed%
 
 # Patient 範例頁面產生重複錨點，不影響 FHIR 資源內容驗證，暫時忽略此 HTML 警告。
-%Patient_pat-ds,hcpat-ds,pat-ds%
+%The html source has duplicate anchor%
 
 # FHIR R4 繼承的 maxValueSet Extension 已被棄用，非 EMPD 自行定義，暫不調整。
 %http://hl7.org/fhir/StructureDefinition/regex%
 %http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet%
+
+# path-image-source 參數由 IG Publisher 自動產生，目前尚未納入 ig-parameters 值集，故保留此驗證訊息之說明。
+%The System URI could not be determined for the code 'path-image-source'%
