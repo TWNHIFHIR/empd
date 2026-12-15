@@ -1,0 +1,1 @@
+{ "multilanguage-format": false, "defaults": { "Any": { "template-ai": "", "ai": "" }, "Questionnaire": { "template-base": "template/layouts/layout-canonical.html" } } }

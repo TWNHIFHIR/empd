@@ -1,0 +1,5 @@
+{% comment %}fhir2.base.template reads the language from the first folder of page.path. Our pages are in the root
+(multilanguage-format is false), so give it a path in en/ while the list is rendered, then put page back.{% endcomment %}
+{% assign realpage = page %}{% assign page = site.data.artifactspage %}
+{% include fragment-artifacts.html %}
+{% assign page = realpage %}

@@ -50,3 +50,6 @@ yarn.lock
 /temp
 /template
 _*
+
+# index files the IG Publisher writes into the local template
+/ig-template/**/.index.*
