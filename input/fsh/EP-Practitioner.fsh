@@ -28,7 +28,7 @@ Description: "此Profile繼承於臺灣核心-健康照護服務提供人員(TW 
 
 Instance: pra-01-ep
 InstanceOf: PractitionerEMPD
-Title: "電子處方箋-醫事人員基本資料"
+Title: "電子處方箋-醫事人員基本資料範例"
 Description: "電子處方箋-醫事人員基本資料範例"
 Usage: #example
 * meta.profile = "https://nhicore.nhi.gov.tw/empd/StructureDefinition/Practitioner-EMPD"

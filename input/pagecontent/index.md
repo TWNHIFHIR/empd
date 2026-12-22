@@ -1,20 +1,18 @@
 <div class="bg-warning" style="ol { counter-reset: item } li { display: block } li:before { content: counters（item, ">
-因考量實作需求，於2026/11/23異動以下內容：<br><br>
+因考量實作需求，於2026/11/30異動以下內容：<br><br>
 
 <ol>
-  <li>修正代碼 <a href="CodeSystem-organization-identifier-tw.html">CodeSystem: NHI-電子處方箋-特約醫事機構（organization-identifier-tw）</a></li>
-</ol>
-
-請留意這些異動，以避免影響您的實作。
-<br/>
-因考量實作需求，於2026/11/10異動以下內容：<br><br>
-
-<ol>
-  <li>更新代碼 <a href="CodeSystem-NHIMedication-cs.html">CodeSystem: NHI-電子處方箋-用藥品項（NHIMedication-cs）</a></li>
   <li>更新代碼 <a href="CodeSystem-organization-identifier-tw.html">CodeSystem: NHI-電子處方箋-特約醫事機構（organization-identifier-tw）</a></li>
-  <li>修改<a href="StructureDefinition-MedicationRequest-EMPD.html">Profile：電子處方箋-處方內容（MedicationRequest-EMPD）</a>：修正限制條件 empd-medreq-3。</li>
 </ol>
+<ol>
+  <li>更新代碼 <a href="CodeSystem-NHIMedication-cs.html">CodeSystem: NHI-電子處方箋-用藥品項 （NHIMedication-cs）</a></li>
+</ol>
+<ol>
+  <li>更新代碼 <a href="CodeSystem-NHIMaterial-cs.html">CodeSystem: NHI-電子處方箋-特材收載品項（NHIMaterial-cs）</a></li>
+</ol>
+
 請留意這些異動，以避免影響您的實作。
+
 </div>
 
 ### 專案介紹

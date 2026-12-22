@@ -37,7 +37,7 @@ Expression: "value.ofType(Quantity).value.all(toString().matches('^[0-9]{1,4}([.
 
 Instance: obs-ep
 InstanceOf: ObservationEMPDBodyWeight
-Title: "電子處方箋-體重"
+Title: "電子處方箋-體重範例"
 Description: "電子處方箋-患者體重範例"
 Usage: #example
 * meta.profile = "https://nhicore.nhi.gov.tw/empd/StructureDefinition/Observation-EMPD-BodyWeight"
