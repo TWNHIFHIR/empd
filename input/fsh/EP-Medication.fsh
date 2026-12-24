@@ -217,27 +217,3 @@ Usage: #example
     * denominator.unit = "Tablet"
     * denominator.code = #{tbl}
     * denominator.system = "http://unitsofmeasure.org"
-
-Instance: med-07-ep
-InstanceOf: MedicationEMPD
-Title: "電子處方箋-健保代碼藥品-利他能錠 10 毫克"
-Description: "電子處方箋-健保代碼 BC27080100 利他能錠 10 毫克 藥品(Medication)資訊範例。"
-Usage: #example
-* meta.profile = "https://nhicore.nhi.gov.tw/empd/StructureDefinition/Medication-EMPD"
-* code
-  * coding[nhi-medication] = https://nhicore.nhi.gov.tw/empd/CodeSystem/NHIMedication-cs#BC27080100
-  * text = "Methylphenidate Hydrochloride"
-* form = $v3-orderableDrugForm#TAB
-  * text = "錠劑"
-* ingredient
-  * itemCodeableConcept.coding = $snomed#42163009 "Methylphenidate hydrochloride (substance)"
-  * itemCodeableConcept.text = "Methylphenidate hydrochloride"
-  * strength
-    * numerator.value = 10
-    * numerator.unit = "mg"
-    * numerator.code = #mg
-    * numerator.system = "http://unitsofmeasure.org"
-    * denominator.value = 1
-    * denominator.unit = "Tablet"
-    * denominator.code = #{tbl}
-    * denominator.system = "http://unitsofmeasure.org"

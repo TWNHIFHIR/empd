@@ -471,49 +471,8 @@ Usage: #example
     * code = #{tbl}
 * extension[TotalMedicationDays].valuePositiveInt = 28
 
-Instance: med-req-07-ep
-InstanceOf: MedicationRequestEMPD
-Title: "電子處方箋-處方內容-健保代碼BC27080100"
-Description: "電子處方箋-處方內容(MedicationRequest)使用健保代碼BC27080100 利他能錠 10 毫克。"
-Usage: #example
-* meta.profile = "https://nhicore.nhi.gov.tw/empd/StructureDefinition/MedicationRequest-EMPD"
-* identifier[PrescriptionNo]
-  * system = "https://nhicore.nhi.gov.tw/empd/identifier/prescription"
-  * value = "Med000004"
-* identifier[Item]
-  * use = #secondary
-  * value = "1"
-* insurance = Reference(cov-01-ep)
-* status = #active
-* intent = #order
-* medicationReference = Reference(med-07-ep)
-* subject = Reference(pat-ep)
-* category[typesOfPrescription] = $TypeOfPrescription-cs#D
-* category[orderType] = $OrderType-cs#1
-* category[selfpayStatus] = $SelfpayStatus-cs#N "非自費"
-* dosageInstruction
-  * timing.repeat.frequency = 2
-  * timing.code = $GTSAbbreviation#BID
-  * route = $medication-path-tw-cs#PO
-  * doseAndRate.doseQuantity
-    * value = 1
-    * unit = "tablet"
-    * system = "http://unitsofmeasure.org"
-    * code = #{tbl}
-* dispenseRequest
-  * validityPeriod
-    * start = "2026-08-24"
-    * end = "2026-08-26"
-  * numberOfRepeatsAllowed = 1
-  * expectedSupplyDuration.value = 7
-  * quantity
-    * value = 14
-    * unit = "tablet"
-    * system = "http://unitsofmeasure.org"
-    * code = #{tbl}
-* extension[TotalMedicationDays].valuePositiveInt = 28
 
-Instance: med-req-08-ep
+Instance: med-req-07-ep
 InstanceOf: MedicationRequestEMPD
 Title: "電子處方箋-無健保代碼特材－冠狀動脈血管內碎石術導管"
 Description: "電子處方箋-處方內容(MedicationRequest)使用無健保代碼之特材 冠狀動脈血管內碎石術導管。"
@@ -544,7 +503,7 @@ Usage: #example
   * numberOfRepeatsAllowed = 1
 * extension[TotalMedicationDays].valuePositiveInt = 1
 
-Instance: med-req-09-ep
+Instance: med-req-08-ep
 InstanceOf: MedicationRequestEMPD
 Title: "電子處方箋-健保代碼特材－\"普惠\"注射帽(免針安全型)\""
 Description: "電子處方箋-處方內容(MedicationRequest)使用健保代碼之特材 \"普惠\"注射帽(免針安全型)\"。"

@@ -120,12 +120,6 @@ Usage: #example
 * section[MedicationPrescribed][=].code.text = "Medication prescribed Narrative Narrative"
 * section[MedicationPrescribed][=].entry[0] = Reference(Medication/med-01-ep)
 * section[MedicationPrescribed][=].entry[=] = Reference(MedicationRequest/med-req-01-ep)
-* section[MedicationPrescribed][1].extension[CombinedPrescriptionNote].url = "https://nhicore.nhi.gov.tw/empd/StructureDefinition/Extension-CombinedPrescriptionNote"
-* section[MedicationPrescribed][=].extension[CombinedPrescriptionNote].valueBoolean = true
-* section[MedicationPrescribed][=].code = $loinc#29551-9
-* section[MedicationPrescribed][=].code.text = "Medication prescribed Narrative Narrative"
-* section[MedicationPrescribed][=].entry[0] = Reference(Medication/med-07-ep)
-* section[MedicationPrescribed][=].entry[=] = Reference(MedicationRequest/med-req-07-ep)
 
 Instance: com-02-ep
 InstanceOf: CompositionEMPD
@@ -252,7 +246,7 @@ Usage: #example
 * section[MedicationPrescribed][=].extension[CombinedPrescriptionNote].valueBoolean = false
 * section[MedicationPrescribed].code = $loinc#29551-9
 * section[MedicationPrescribed].code.text = "Medication prescribed Narrative Narrative"
-* section[MedicationPrescribed].entry[0] = Reference(MedicationRequest/med-req-08-ep)
+* section[MedicationPrescribed].entry[0] = Reference(MedicationRequest/med-req-07-ep)
 
 Instance: com-06-ep
 InstanceOf: CompositionEMPD
@@ -282,4 +276,4 @@ Usage: #example
 * section[MedicationPrescribed][=].extension[CombinedPrescriptionNote].valueBoolean = false
 * section[MedicationPrescribed].code = $loinc#29551-9
 * section[MedicationPrescribed].code.text = "Medication prescribed Narrative Narrative"
-* section[MedicationPrescribed].entry[0] = Reference(MedicationRequest/med-req-09-ep)
+* section[MedicationPrescribed].entry[0] = Reference(MedicationRequest/med-req-08-ep)

@@ -7,7 +7,7 @@ Id: Practitioner-EMPD
 Title: "電子處方箋-醫事人員基本資料"
 Description: "此Profile繼承於臺灣核心-健康照護服務提供人員(TW Core Practitioner)，並用於紀錄電子處方箋的醫事人員基本資料  [[*FMM1*](http://build.fhir.org/versions.html#maturity)]"
 
-* identifier[medicalLicenseNumber] ^short = "醫師證號。開立第一級、第二級及第三級管制藥品專用處方箋，此欄位為必填。[應填入醫事人員證書字號]"
+* identifier[medicalLicenseNumber] ^short = "醫師證號。[應填入醫事人員證書字號]"
 * identifier[medicalLicenseNumber].system = "https://dep.mohw.gov.tw/DOMA"
 * identifier[medicalLicenseNumber].system ^short  = "醫師證號的命名空間（namespace），請固定填「https://dep.mohw.gov.tw/DOMA」。"
 * identifier[medicalLicenseNumber].value ^maxLength = 30
@@ -15,12 +15,12 @@ Description: "此Profile繼承於臺灣核心-健康照護服務提供人員(TW 
 * name 1..1
 * name.text 1..1
 * name.text ^maxLength = 60
-* telecom ^short = "照護服務提供人員的詳細聯絡方式（適用於所有角色）。[應填入醫師聯絡電話]。開立第一級、第二級及第三級管制藥品專用處方箋，此欄位為必填。"
+* telecom ^short = "照護服務提供人員的詳細聯絡方式（適用於所有角色）。[應填入醫師聯絡電話]。"
 * telecom.value ^maxLength = 20
 * qualification 0..1 MS
   * identifier 1..1 MS
     * value 1..1
-      * ^short = "唯一值。開立第一級、第二級及第三級管制藥品專用處方箋，此欄位為必填。[應填入管制藥品使用執照號碼]"
+      * ^short = "唯一值。[應填入管制藥品使用執照號碼]"
       * ^maxLength = 30
     * system 1..1
     * system = "https://cdmis.fda.gov.tw"

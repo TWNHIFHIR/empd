@@ -53,17 +53,13 @@ Description: "此Profiles用於打包電子處方箋所有相關資料，利用�
 * entry[MedicationRequest].resource 1.. MS
 * entry[MedicationRequest].resource only $MedicationRequest-EMPD 
 * obeys enc-nhi-1
-* obeys empd-medreq-1
+
 
 Invariant: enc-nhi-1
 Description: "當就醫身分別為健保時，健保卡就醫序號為必填。"
 Severity: #error
 Expression: "entry.resource.ofType(Coverage).where(type.coding.where(system = 'https://nhicore.nhi.gov.tw/empd/CodeSystem/nhi-identity-type' and code = '00').exists()).exists() implies entry.resource.ofType(Encounter).identifier.where(system = 'https://nhicore.nhi.gov.tw/empd/func-sequence-number').exists()"
 
-Invariant: empd-medreq-1
-Description: "當處方箋種類註記為管制藥品（D、E、F）時，醫師證號及管制藥品醫師證號皆須填寫。"
-Severity: #error
-Expression: "entry.resource.ofType(MedicationRequest).where(category.coding.where(system = 'https://nhicore.nhi.gov.tw/empd/CodeSystem/TypeOfPrescription-cs' and (code = 'D' or code = 'E' or code = 'F')).exists()).exists().not() or entry.resource.ofType(Composition).author.resolve().ofType(Practitioner).where(identifier.where(type.coding.where(system = 'http://terminology.hl7.org/CodeSystem/v2-0203' and code = 'MD').exists()).exists() and qualification.identifier.where(system = 'https://cdmis.fda.gov.tw').exists()).exists()"
 
 Instance: bun-01-ep
 InstanceOf: BundleEMPD
@@ -107,14 +103,9 @@ Usage: #example
   * fullUrl = "https://nhicore.nhi.gov.tw/empd/Medication/med-01-ep"
   * resource = med-01-ep
 * entry[+]
-  * fullUrl = "https://nhicore.nhi.gov.tw/empd/Medication/med-07-ep"
-  * resource = med-07-ep
-* entry[+]
   * fullUrl = "https://nhicore.nhi.gov.tw/empd/MedicationRequest/med-req-01-ep"
   * resource = med-req-01-ep
-* entry[+]
-  * fullUrl = "https://nhicore.nhi.gov.tw/empd/MedicationRequest/med-req-07-ep"
-  * resource = med-req-07-ep
+
 
 Instance: bun-02-ep
 InstanceOf: BundleEMPD
@@ -290,8 +281,8 @@ Usage: #example
   * fullUrl = "https://nhicore.nhi.gov.tw/empd/Coverage/cov-01-ep"
   * resource = cov-01-ep
 * entry[+]
-  * fullUrl = "https://nhicore.nhi.gov.tw/empd/MedicationRequest/med-req-08-ep"
-  * resource = med-req-08-ep
+  * fullUrl = "https://nhicore.nhi.gov.tw/empd/MedicationRequest/med-req-07-ep"
+  * resource = med-req-07-ep
 
   Instance: bun-06-ep
 InstanceOf: BundleEMPD
@@ -329,5 +320,5 @@ Usage: #example
   * fullUrl = "https://nhicore.nhi.gov.tw/empd/Coverage/cov-01-ep"
   * resource = cov-01-ep
 * entry[+]
-  * fullUrl = "https://nhicore.nhi.gov.tw/empd/MedicationRequest/med-req-09-ep"
-  * resource = med-req-09-ep
+  * fullUrl = "https://nhicore.nhi.gov.tw/empd/MedicationRequest/med-req-08-ep"
+  * resource = med-req-08-ep

@@ -66,7 +66,6 @@
 - [電子處方箋-健保代碼BC071521G0之庫魯化錠500毫克](Medication-med-04-ep.html)
 - [電子處方箋-健保代碼BC26406100之恩排糖膜衣錠10毫克](Medication-med-05-ep.html)
 - [電子處方箋-健保代碼AB48089100之代蜜持續性藥效錠30毫克](Medication-med-06-ep.html)
-- [電子處方箋-健保代碼BC27080100之利他能錠10毫克](Medication-med-07-ep.html)
 
 ### MedicationRequest
 
@@ -76,6 +75,5 @@
 - [電子處方箋-處方內容-健保代碼BC071521G0之庫魯化錠500毫克](MedicationRequest-med-req-04-ep.html)
 - [電子處方箋-處方內容-健保代碼BC26406100之恩排糖膜衣錠10毫克](MedicationRequest-med-req-05-ep.html)
 - [電子處方箋-處方內容-健保代碼AB48089100之代蜜持續性藥效錠30毫克](MedicationRequest-med-req-06-ep.html)
-- [電子處方箋-處方內容-健保代碼BC27080100之利他能錠10毫克](MedicationRequest-med-req-07-ep.html)
-- [電子處方箋-處方內容-無健保代碼特材之冠狀動脈血管內碎石術導管](MedicationRequest-med-req-08-ep.html)
-- [電子處方箋-處方內容-健保代碼特材之"普惠"注射帽(免針安全型)](MedicationRequest-med-req-09-ep.html)
+- [電子處方箋-處方內容-無健保代碼特材之冠狀動脈血管內碎石術導管](MedicationRequest-med-req-07-ep.html)
+- [電子處方箋-處方內容-健保代碼特材之"普惠"注射帽(免針安全型)](MedicationRequest-med-req-08-ep.html)
