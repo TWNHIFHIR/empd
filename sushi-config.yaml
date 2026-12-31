@@ -23,6 +23,7 @@ dependencies:
       id: TWCore
       uri: https://twcore.mohw.gov.tw/ig/twcore/ImplementationGuide/tw.gov.mohw.twcore
       version: 0.3.2
+    hl7.terminology.r4: 7.5.0
 #menu:
 #  Home: index.html
 #  Artifacts: artifacts.html
