@@ -474,7 +474,7 @@ Usage: #example
 
 Instance: med-req-07-ep
 InstanceOf: MedicationRequestEMPD
-Title: "電子處方箋-無健保代碼特材－冠狀動脈血管內碎石術導管"
+Title: "電子處方箋-處方內容-無健保代碼特材－冠狀動脈血管內碎石術導管範例"
 Description: "電子處方箋-處方內容(MedicationRequest)使用無健保代碼之特材 冠狀動脈血管內碎石術導管。"
 Usage: #example
 * meta.profile = "https://nhicore.nhi.gov.tw/empd/StructureDefinition/MedicationRequest-EMPD"
@@ -505,7 +505,7 @@ Usage: #example
 
 Instance: med-req-08-ep
 InstanceOf: MedicationRequestEMPD
-Title: "電子處方箋-健保代碼特材－\"普惠\"注射帽(免針安全型)\""
+Title: "電子處方箋-處方內容-健保代碼特材－\"普惠\"注射帽(免針安全型)\"範例"
 Description: "電子處方箋-處方內容(MedicationRequest)使用健保代碼之特材 \"普惠\"注射帽(免針安全型)\"。"
 Usage: #example
 * meta.profile = "https://nhicore.nhi.gov.tw/empd/StructureDefinition/MedicationRequest-EMPD"
